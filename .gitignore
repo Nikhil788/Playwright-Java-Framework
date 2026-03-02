@@ -1,0 +1,17 @@
+# Maven build folder
+target/
+
+# Log files
+*.log
+
+# Playwright reports
+*.html
+*.json
+
+# IntelliJ IDEA / IDE files
+.idea/
+*.iml
+*.class
+
+# Node modules (required by Playwright)
+node_modules/
