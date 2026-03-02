@@ -1,0 +1,10 @@
+2025-12-03 15:02:42 INFO  BaseTest:80 - Log4j initialized for this run: 2025_12_03_15-02-42
+2025-12-03 15:02:42 INFO  BaseTest:54 - Browser initialize
+2025-12-03 15:03:37 INFO  BaseTest:12 - Login TestCases started
+2025-12-03 15:03:41 INFO  BaseTest:15 - Entered credentials
+2025-12-03 15:03:43 INFO  BaseTest:18 - Verify login
+2025-12-03 15:03:43 INFO  BaseTest:23 - Login Successful
+2025-12-03 15:03:48 INFO  BaseTest:30 - Login TestCases ended
+2025-12-03 15:03:48 INFO  BaseTest:12 - Login TestCases started
+2025-12-03 15:03:52 INFO  BaseTest:15 - Entered credentials
+2025-12-03 15:03:52 INFO  BaseTest:66 - Closing browser

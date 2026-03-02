@@ -1,0 +1,9 @@
+2025-11-11 10:50:09 INFO  BaseTest:80 - Log4j initialized for this run: 2025_11_11_10-50-09
+2025-11-11 10:50:09 INFO  BaseTest:54 - Browser initialize
+2025-11-11 10:50:23 INFO  BaseTest:11 - Logging into Application
+2025-11-11 10:50:29 INFO  BaseTest:13 - Navigating to HomePage
+2025-11-11 10:50:29 INFO  BaseTest:19 - Filter Test Case Started
+2025-11-11 10:50:29 INFO  BaseTest:20 - Selecting Option
+2025-11-11 10:50:32 INFO  BaseTest:22 - Checking if the Filter is Applied or not
+2025-11-11 10:50:34 INFO  BaseTest:24 - Filter Test Case Finished
+2025-11-11 10:50:34 INFO  BaseTest:66 - Closing browser

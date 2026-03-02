@@ -60,7 +60,7 @@ public class PlaywrightFactory {
                                 .launch(new LaunchOptions()
                                         .setHeadless(Boolean.getBoolean(prop.getProperty("headless")))
                                         .setArgs(Arrays.asList("--start-maximized"))
-                                        .setSlowMo(2000)
+                                        //.setSlowMo(2000)
                                 )
                 );
                 break;
@@ -71,7 +71,7 @@ public class PlaywrightFactory {
                                 .launch(new LaunchOptions()
                                         .setHeadless(Boolean.getBoolean(prop.getProperty("headless")))
                                         .setArgs(Arrays.asList("--start-maximized"))
-                                        .setSlowMo(2000)
+                                        //.setSlowMo(2000)
                                 )
                 );
                 break;
@@ -94,7 +94,7 @@ public class PlaywrightFactory {
                                         .setHeadless(Boolean.getBoolean(prop.getProperty("headless")))
                                         .setChannel("chrome")
                                         .setArgs(Arrays.asList("--start-maximized"))
-                                        .setSlowMo(2000)
+                                        //.setSlowMo(2000)
                                 )
                 );
                 break;
@@ -105,7 +105,7 @@ public class PlaywrightFactory {
                                 .launch(new LaunchOptions()
                                         .setHeadless(Boolean.getBoolean(prop.getProperty("headless")))
                                         .setChannel("msedge")
-                                        .setSlowMo(2000)
+                                        //.setSlowMo(2000)
                                 )
                 );
                 break;

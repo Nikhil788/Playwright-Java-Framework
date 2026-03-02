@@ -1,0 +1,33 @@
+2025-11-28 16:09:28 INFO  BaseTest:80 - Log4j initialized for this run: 2025_11_28_16-09-28
+2025-11-28 16:09:28 INFO  BaseTest:54 - Browser initialize
+2025-11-28 16:09:43 INFO  BaseTest:12 - Login TestCases started
+2025-11-28 16:09:47 INFO  BaseTest:15 - Entered credentials
+2025-11-28 16:09:49 INFO  BaseTest:18 - Verify login
+2025-11-28 16:09:49 INFO  BaseTest:23 - Login Successful
+2025-11-28 16:09:53 INFO  BaseTest:30 - Login TestCases ended
+2025-11-28 16:09:53 INFO  BaseTest:12 - Login TestCases started
+2025-11-28 16:09:57 INFO  BaseTest:15 - Entered credentials
+2025-11-28 16:09:59 INFO  BaseTest:18 - Verify login
+2025-11-28 16:09:59 ERROR BaseTest:27 - Login Unsuccessful
+2025-11-28 16:09:59 INFO  BaseTest:30 - Login TestCases ended
+2025-11-28 16:09:59 INFO  BaseTest:12 - Login TestCases started
+2025-11-28 16:10:03 INFO  BaseTest:15 - Entered credentials
+2025-11-28 16:10:05 INFO  BaseTest:18 - Verify login
+2025-11-28 16:10:05 INFO  BaseTest:23 - Login Successful
+2025-11-28 16:10:09 INFO  BaseTest:30 - Login TestCases ended
+2025-11-28 16:10:09 INFO  BaseTest:12 - Login TestCases started
+2025-11-28 16:10:13 INFO  BaseTest:15 - Entered credentials
+2025-11-28 16:10:20 INFO  BaseTest:18 - Verify login
+2025-11-28 16:10:20 INFO  BaseTest:23 - Login Successful
+2025-11-28 16:10:24 INFO  BaseTest:30 - Login TestCases ended
+2025-11-28 16:10:24 INFO  BaseTest:12 - Login TestCases started
+2025-11-28 16:10:28 INFO  BaseTest:15 - Entered credentials
+2025-11-28 16:10:30 INFO  BaseTest:18 - Verify login
+2025-11-28 16:10:30 INFO  BaseTest:23 - Login Successful
+2025-11-28 16:10:34 INFO  BaseTest:30 - Login TestCases ended
+2025-11-28 16:10:34 INFO  BaseTest:12 - Login TestCases started
+2025-11-28 16:10:39 INFO  BaseTest:15 - Entered credentials
+2025-11-28 16:10:41 INFO  BaseTest:18 - Verify login
+2025-11-28 16:10:41 INFO  BaseTest:23 - Login Successful
+2025-11-28 16:10:45 INFO  BaseTest:30 - Login TestCases ended
+2025-11-28 16:10:45 INFO  BaseTest:66 - Closing browser
