@@ -122,7 +122,6 @@ public class PlaywrightFactory {
         tlPage.set(getBrowserContext().newPage());
         getPage().navigate(prop.getProperty("url").trim());
         return getPage();
-
     }
 
     // this method is used to initialize the properties from config file

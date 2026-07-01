@@ -12,3 +12,4 @@ public class HomePageTest extends BaseTest {
         Assert.assertTrue(amazonPage.verifyItemAdded());
     }
 }
+
